@@ -1,0 +1,651 @@
+{
+  "meta": {
+    "description": "O Architecture 3D é um estúdio de arquitetura. Casas, torres e edifícios públicos, projetados em três dimensões."
+  },
+  "brand": {
+    "homeLabel": "Architecture 3D — início"
+  },
+  "nav": {
+    "projects": "Projetos",
+    "experience": "Experiência",
+    "about": "Sobre",
+    "primary": "Navegação principal",
+    "mobile": "Navegação móvel",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu"
+  },
+  "language": {
+    "label": "Idioma",
+    "choose": "Escolher idioma"
+  },
+  "common": {
+    "location": "Contexto",
+    "year": "Ano",
+    "category": "Categoria",
+    "photograph": "Fotografia",
+    "builtArea": "Área construída",
+    "allProjects": "Todos os projetos",
+    "backToTop": "Voltar ao topo",
+    "scroll": "Rolar",
+    "photoCredit": "Foto — {{author}} / {{source}}",
+    "figure": "Fig. {{n}}"
+  },
+  "studio": {
+    "tagline": "Arquitetura · Interiores · 3D"
+  },
+  "categories": {
+    "all": "Todos",
+    "residential": "Residencial",
+    "minimalist": "Minimalista",
+    "contemporary": "Contemporâneo",
+    "commercial": "Comercial",
+    "experimental": "Experimental",
+    "brutalist": "Brutalista",
+    "sustainable": "Sustentável",
+    "futuristic": "Futurista"
+  },
+  "hero": {
+    "eyebrow": "Estúdio internacional de arquitetura",
+    "titleLines": [
+      "Arquitetura",
+      "além das",
+      "fronteiras."
+    ],
+    "description": "Estúdio de arquitetura. Casas, torres e edifícios públicos, projetados em três dimensões e construídos em concreto, madeira e vidro.",
+    "cta": "Explorar projetos",
+    "scrollLabel": "Rolar até os projetos",
+    "imageAlt": "Pilares altos de concreto que se afastam em um corredor escuro",
+    "insetAlt": "Fachada moderna de concreto com o ritmo de janelas repetidas"
+  },
+  "projects": {
+    "eyebrow": "01 — Projetos",
+    "title": "Obras selecionadas,",
+    "intro": "Casas, torres, museus e pavilhões. Todo projeto é modelado em três dimensões antes de ser detalhado para a obra.",
+    "filterLabel": "Filtrar projetos por categoria",
+    "showing": "Exibindo {{visible}} / {{total}}",
+    "countLabel_one": "{{count}} projeto",
+    "countLabel_other": "{{count}} projetos",
+    "items": {
+      "casa-horizon": {
+        "location": "Encosta litorânea",
+        "summary": "Uma casa térrea recuada em relação ao topo da colina, de modo que o mar só aparece quando se está dentro.",
+        "concept": [
+          "A planta tem um cômodo de profundidade. Cada espaço recebe luz por dois lados e olha através da casa para a água, sem corredor entre a entrada e a vista.",
+          "Cobertura e paredes têm o mesmo revestimento cinza e permanecem baixas; da estrada, a construção parece parte da crista e não algo colocado sobre ela."
+        ],
+        "materials": [
+          {
+            "name": "Pinho envelhecido",
+            "detail": "Revestimento sem tratamento, que prateia com o ar salino."
+          },
+          {
+            "name": "Zinco com junta em pé",
+            "detail": "Uma única superfície de cobertura que desce e se dobra sobre as paredes."
+          },
+          {
+            "name": "Reboco de cal",
+            "detail": "Paredes internas, aplicado à mão em três demãos."
+          },
+          {
+            "name": "Pedra local",
+            "detail": "Terraços e muro do jardim, extraída nas proximidades."
+          }
+        ],
+        "coverAlt": "Casa cinza de veraneio em uma colina gramada acima do mar",
+        "galleryAlts": [
+          "Casa pequena no alto de uma colina gramada",
+          "Casa isolada junto ao mar",
+          "Quarto escuro com luz entrando por uma janela"
+        ]
+      },
+      "the-concrete-house": {
+        "location": "Lote urbano denso",
+        "summary": "Um só material, uma só malha estrutural e uma única porta para a rua.",
+        "concept": [
+          "A casa é moldada no local e fica como saiu da fôrma. Não há revestimento para esconder uma junta: cada abertura é desenhada uma vez e executada como foi desenhada.",
+          "Os cômodos se separam pela espessura, e não por paredes: vãos profundos, uma escada feita da mesma concretagem e um terraço na cobertura que concentra toda a vegetação."
+        ],
+        "materials": [
+          {
+            "name": "Concreto aparente com marca de tábua",
+            "detail": "Moldado no local com fôrmas de pinho; a textura da madeira permanece na superfície."
+          },
+          {
+            "name": "Contrapiso polido",
+            "detail": "Piso contínuo da sala ao terraço."
+          },
+          {
+            "name": "Aço preto",
+            "detail": "Caixilhos e guarda-corpos, em chapa de 8 mm."
+          },
+          {
+            "name": "Cumaru oleado",
+            "detail": "Portas e venezianas, o único material quente."
+          }
+        ],
+        "coverAlt": "Casa contemporânea em concreto branco e marrom",
+        "galleryAlts": [
+          "Escada de concreto em espiral descendo por dentro de uma estrutura",
+          "Parede de concreto branco à luz do dia",
+          "Sala moderna com grandes janelas e vista"
+        ]
+      },
+      "skyline-residence": {
+        "location": "Quadra urbana central",
+        "summary": "Uma torre residencial recortada em volumes empilhados, cada um recuando para abrir um terraço ajardinado.",
+        "concept": [
+          "Da rua, os recuos formam um perfil contra o céu. Por dentro, tornam-se jardins: a cada três andares há um terraço coletivo com árvores adultas plantadas em solo profundo.",
+          "A estrutura é um núcleo de concreto com um pórtico leve no perímetro, o que deixa a fachada livre para ser quase toda de vidro."
+        ],
+        "materials": [
+          {
+            "name": "Vidro de baixo teor de ferro",
+            "detail": "Pele de vidro do piso ao teto, com vidro triplo."
+          },
+          {
+            "name": "Alumínio anodizado",
+            "detail": "Brises verticais que protegem as fachadas sul e oeste."
+          },
+          {
+            "name": "Concreto moldado no local",
+            "detail": "Núcleo e lajes, deixados aparentes nos halls."
+          },
+          {
+            "name": "Terraços plantados",
+            "detail": "Espécies nativas em canteiros de solo com 1,2 m de profundidade."
+          }
+        ],
+        "coverAlt": "Arranha-céus de vidro acima de árvores verdes",
+        "galleryAlts": [
+          "Arranha-céu de vidro com fachada escalonada",
+          "Arranha-céu moderno contra um céu azul limpo",
+          "Edifícios com pele de vidro"
+        ]
+      },
+      "urban-museum": {
+        "location": "Esquina urbana",
+        "summary": "Um museu cuja pele facetada transforma a esquina da rua em uma sala pública.",
+        "concept": [
+          "O térreo é aberto em três lados e não tem fila de bilheteria: o foyer faz parte da rua, e as galerias começam onde começa a escada.",
+          "Acima dele, uma pele de painéis repetidos filtra a luz do norte para os andares expositivos, de modo que as galerias são iluminadas de forma uniforme e nunca pelo sol direto."
+        ],
+        "materials": [
+          {
+            "name": "Painéis de concreto pré-moldado",
+            "detail": "Módulos hexagonais moldados a partir de três fôrmas."
+          },
+          {
+            "name": "Aço inoxidável escovado",
+            "detail": "Corrimãos e a face inferior da marquise de entrada."
+          },
+          {
+            "name": "Piso de carvalho",
+            "detail": "Pisos das galerias, assentados em tábuas longas."
+          },
+          {
+            "name": "Cobertura de vidro serigrafado",
+            "detail": "Sobre a escada principal, impresso para reduzir o sol direto."
+          }
+        ],
+        "coverAlt": "Edifício com fachada hexagonal contra o céu",
+        "galleryAlts": [
+          "Edifício com fachada em padrão contra o céu",
+          "Edifício de concreto com cobertura de vidro e escadas",
+          "Edifício com fachada curva texturizada e escadas"
+        ]
+      },
+      "villa-serenity": {
+        "location": "Beira de lago",
+        "summary": "Uma villa organizada em torno de uma única piscina, com sombra profunda em todos os lados.",
+        "concept": [
+          "Os espaços de estar se abrem direto para a água. As coberturas avançam dois metros além do vidro, de modo que os terraços permanecem frescos durante a tarde e o interior nunca recebe sol direto.",
+          "Tudo é branco ou cinza-pedra. A cor vem do que o terreno oferece: o lago, o jardim, a luz do fim do dia."
+        ],
+        "materials": [
+          {
+            "name": "Reboco branco de cal",
+            "detail": "Paredes, renovado em vez de repintado."
+          },
+          {
+            "name": "Mármore de Carrara",
+            "detail": "Piso dos terraços e borda da piscina."
+          },
+          {
+            "name": "Ripas de teca",
+            "detail": "Forros sob os beirais das coberturas."
+          },
+          {
+            "name": "Azulejo artesanal da piscina",
+            "detail": "Fosco, cinza-esverdeado, queimado em pequenas fornadas."
+          }
+        ],
+        "coverAlt": "Villa de concreto branco e cinza ao lado de uma piscina",
+        "galleryAlts": [
+          "Villa de concreto branco com piscina",
+          "Villa branca moderna com piscina e área de estar externa",
+          "Villa branca ao lado de uma piscina, em tons de cinza"
+        ]
+      },
+      "the-white-pavilion": {
+        "location": "Jardim em ilha",
+        "summary": "Um único volume branco construído para estudar como a luz se move sobre uma superfície ao longo de um dia.",
+        "concept": [
+          "O pavilhão não tem programa além de ser percorrido. Uma cobertura curva repousa sobre colunas esbeltas, e um corredor estreito leva da sombra da entrada a uma abertura luminosa no fundo.",
+          "Com 120 metros quadrados, é a menor obra do estúdio e a mais próxima de uma maquete: cada decisão está à vista."
+        ],
+        "materials": [
+          {
+            "name": "Reboco branco de cal e cimento",
+            "detail": "Paredes e cobertura, desempenados em um único dia."
+          },
+          {
+            "name": "Aço bruto",
+            "detail": "Colunas redondas, com 120 mm de seção."
+          },
+          {
+            "name": "Ripas de lariço",
+            "detail": "Revestimento do corredor de entrada."
+          },
+          {
+            "name": "Vidro jateado",
+            "detail": "A parede do fundo, que brilha sem revelar o jardim."
+          }
+        ],
+        "coverAlt": "Edifício branco minimalista de forma arquitetônica distinta",
+        "galleryAlts": [
+          "Cobertura curva sobre colunas brancas esbeltas",
+          "Corredor estreito com paredes verticais de madeira levando a uma porta branca e luminosa",
+          "Vista em preto e branco de uma quina de concreto com sombras triangulares nítidas"
+        ]
+      },
+      "casa-aurea": {
+        "location": "Encosta voltada a oeste",
+        "summary": "Uma casa construída em torno da hora que antecede o pôr do sol, quando a fachada de pedra ganha a cor do mel.",
+        "concept": [
+          "As salas voltam-se para oeste e ficam sob um beiral profundo de pedra, de modo que o sol baixo do fim da tarde alcança o piso, mas nunca o vidro.",
+          "Por dentro, paredes de réguas de madeira absorvem o som e suavizam a luz. O silêncio da casa tem menos a ver com isolamento do que com o ritmo de suas superfícies."
+        ],
+        "materials": [
+          {
+            "name": "Calcário polido",
+            "detail": "Fachada e terraços, extraído a 40 km do terreno."
+          },
+          {
+            "name": "Carvalho ripado",
+            "detail": "Revestimento das paredes das áreas de estar, sem verniz."
+          },
+          {
+            "name": "Reboco de cal",
+            "detail": "Quartos e corredores, tingido com ocre natural."
+          },
+          {
+            "name": "Bronze",
+            "detail": "Caixilhos e puxadores, que escurecem com o uso."
+          }
+        ],
+        "coverAlt": "Casa moderna com detalhes de pedra iluminada pela luz do pôr do sol",
+        "galleryAlts": [
+          "Villa branca com pátio e piscina, entre árvores, na luz do fim da tarde",
+          "Interior tranquilo com paredes de madeira ripada e luz quente e suave sobre a sala de estar",
+          "Cômodo com vigas de madeira aparentes, um sofá e um abajur aceso"
+        ]
+      },
+      "the-black-pavilion": {
+        "location": "Clareira arborizada",
+        "summary": "Uma única massa de concreto escuro, nervurada por fora para que a luz tenha onde cortar.",
+        "concept": [
+          "O pavilhão é uma galeria quase sem janelas. As paredes são moldadas com nervuras verticais de 90 mm de profundidade, e a sombra que elas projetam muda o tom do edifício da manhã ao fim do dia.",
+          "Escadas, rampas e um terraço coberto são escavados no volume, e não acrescentados a ele; o edifício se lê como um bloco único que foi esculpido."
+        ],
+        "materials": [
+          {
+            "name": "Concreto pigmentado",
+            "detail": "Moldado no local com óxido preto na mistura, nervurado por matrizes na fôrma."
+          },
+          {
+            "name": "Degraus jateados",
+            "detail": "Pisos e patamares, com a superfície áspera para dar aderência no inverno."
+          },
+          {
+            "name": "Aço enegrecido",
+            "detail": "Corrimãos e folhas de porta, encerados em vez de pintados."
+          },
+          {
+            "name": "Agregado de basalto",
+            "detail": "Aparente no piso da galeria inferior."
+          }
+        ],
+        "coverAlt": "Vista monocromática de um edifício brutalista de concreto com fachada nervurada e árvores à frente",
+        "galleryAlts": [
+          "Estrutura brutalista de concreto, com volumes empilhados e formas angulares",
+          "Arquitetura de concreto bruto com escadas e espaços abertos",
+          "Fachada de concreto em preto e branco, com uma malha densa de janelas bem recuadas"
+        ]
+      },
+      "solstice-house": {
+        "location": "Campo aberto",
+        "summary": "Uma casa de madeira que acompanha a trajetória do sol ao longo do ano e quase não precisa de mais nada para se manter aquecida.",
+        "concept": [
+          "As aberturas foram dimensionadas para o sol de inverno, que alcança a parede do fundo da sala em junho e é bloqueado pelo beiral em dezembro. O aquecimento é um pequeno fogão a lenha, raramente aceso.",
+          "A estrutura é de madeira laminada de uma floresta local certificada. A casa toca o chão de leve, sobre pilares de concreto, e o prado sob ela permanece intacto."
+        ],
+        "materials": [
+          {
+            "name": "Madeira laminada cruzada (CLT)",
+            "detail": "Paredes e cobertura, aparentes no interior."
+          },
+          {
+            "name": "Painéis fotovoltaicos na cobertura",
+            "detail": "Cobrem o consumo anual de eletricidade da casa."
+          },
+          {
+            "name": "Isolamento de fibra de madeira",
+            "detail": "300 mm nas paredes, permeável ao vapor."
+          },
+          {
+            "name": "Cisterna de água da chuva",
+            "detail": "Enterrada sob o deque; abastece o jardim e os sanitários."
+          }
+        ],
+        "coverAlt": "Casa moderna de madeira com grandes janelas e um deque, em paisagem rural",
+        "galleryAlts": [
+          "Casa de paredes de pedra branca com painéis solares e um terraço numa encosta verde",
+          "Sala de estar moderna em forma de A, com sofá, tapete e escada, voltada para a floresta",
+          "Vista próxima do telhado triangular verde de uma casa de madeira contra o céu azul"
+        ]
+      },
+      "atelier-no-08": {
+        "location": "Antiga gráfica",
+        "summary": "Um ateliê para doze projetistas, dentro de uma casca de tijolo com a borda de vidro.",
+        "concept": [
+          "O edifício era uma pequena gráfica. Mantivemos as paredes de tijolo e trocamos tudo o que fica atrás delas: uma estrutura de aço, novos pisos e uma fachada de aberturas altas e estreitas.",
+          "A planta é deliberadamente aberta. As mesas ficam junto à borda envidraçada; as instalações e uma única sala de reunião se reúnem no centro escuro da planta."
+        ],
+        "materials": [
+          {
+            "name": "Tijolo de demolição",
+            "detail": "Paredes originais, limpas e rejuntadas."
+          },
+          {
+            "name": "Aço patinável",
+            "detail": "Nova estrutura e requadros das janelas."
+          },
+          {
+            "name": "Vidro float incolor",
+            "detail": "Aberturas de piso a teto, fixas e de abrir."
+          },
+          {
+            "name": "Granilite",
+            "detail": "Pisos, moldados com o entulho da demolição."
+          }
+        ],
+        "coverAlt": "Edifício de escritórios moderno, com fachada de vidro e tijolo, ao pôr do sol",
+        "galleryAlts": [
+          "Fachada de tijolo com janelas de vidro, um guarda-corpo e uma loja no nível da rua",
+          "Escritório amplo e iluminado, com mesas e cadeiras junto a grandes janelas",
+          "Fachada de tijolo com o ritmo de aberturas escuras, altas e estreitas"
+        ]
+      },
+      "ocean-frame": {
+        "location": "Costa de dunas",
+        "summary": "Duas casas sobre palafitas, cada uma emoldurando uma vista diferente da mesma costa.",
+        "concept": [
+          "As casas se erguem sobre estacas de madeira acima da duna, como exige a norma local, e o espaço sob elas fica livre para a passagem da areia e do vento. Da praia, parecem dois quadros leves, um ligeiramente atrás do outro.",
+          "Cada cômodo tem uma grande abertura voltada para o mar e uma pequena voltada para a terra. Escadas e varandas externas fazem do mar parte do percurso diário dentro da casa."
+        ],
+        "materials": [
+          {
+            "name": "Estacas de pinho tratado",
+            "detail": "A fundação, cravada 6 m na areia."
+          },
+          {
+            "name": "Revestimento de cedro",
+            "detail": "Deixado para acinzentar em uma estação."
+          },
+          {
+            "name": "Alumínio naval",
+            "detail": "Caixilhos e guarda-corpos."
+          },
+          {
+            "name": "Tábuas caiadas",
+            "detail": "Pisos e forros internos."
+          }
+        ],
+        "coverAlt": "Duas casas de praia modernas, com escadas externas que levam às varandas",
+        "galleryAlts": [
+          "Sala luminosa de uma casa de praia, com pé-direito alto, grandes janelas e uma varanda",
+          "Uma cadeira e um abajur numa varanda com vista para o oceano",
+          "Vista aérea de casas à beira de uma costa rochosa"
+        ]
+      },
+      "the-vertical-museum": {
+        "location": "Lote urbano estreito",
+        "summary": "Um museu empilhado num terreno de 12 por 30 metros, onde a visita é uma única subida.",
+        "concept": [
+          "O terreno é um lote estreito entre duas ruas, então o museu cresce para o alto. As galerias são empilhadas e ligadas por uma escada contínua, que se torna a principal peça da exposição.",
+          "Uma fachada escura, finamente linear, deixa o ruído da rua do lado de fora. A luz entra, em vez disso, pela escada, vinda do topo do edifício."
+        ],
+        "materials": [
+          {
+            "name": "Alumínio anodizado escuro",
+            "detail": "Brises verticais de 30 mm de profundidade, sobre toda a fachada."
+          },
+          {
+            "name": "Concreto polido claro",
+            "detail": "Escada, rampas e pisos das galerias."
+          },
+          {
+            "name": "Vidro laminado",
+            "detail": "Guarda-corpos da escada e a claraboia."
+          },
+          {
+            "name": "Reboco branco",
+            "detail": "Paredes das galerias, lisas e sem rodapé."
+          }
+        ],
+        "coverAlt": "Edifício de museu moderno, com fachada escura e detalhes brancos",
+        "galleryAlts": [
+          "Visitantes na grande escadaria de uma galeria de arte",
+          "Rampa interna em concreto claro e vidro de um museu de arte contemporânea",
+          "Detalhe de uma fachada moderna com linhas verticais repetidas"
+        ]
+      },
+      "casa-nativa": {
+        "location": "Floresta tropical",
+        "summary": "Uma casa feita do que cresce a até um quilômetro dela e pensada para ficar aberta ao clima.",
+        "concept": [
+          "Bambu, palha de palmeira e telha de barro local compõem quase todo o edifício. Nada veio de longe, e tudo pode ser consertado por quem mora ali.",
+          "Os cômodos são pavilhões em torno de um passadiço sombreado, sem vidro. O ar circula pelas laterais abertas, e os beirais profundos barram a chuva."
+        ],
+        "materials": [
+          {
+            "name": "Bambu tratado",
+            "detail": "Estrutura e forros, tratados com boro contra insetos."
+          },
+          {
+            "name": "Telhas de barro",
+            "detail": "Queimadas na aldeia, a 2 km dali."
+          },
+          {
+            "name": "Palha de palmeira",
+            "detail": "Cobertura dos pavilhões abertos."
+          },
+          {
+            "name": "Terra compactada",
+            "detail": "Pisos e muros baixos, selados com óleo natural."
+          }
+        ],
+        "coverAlt": "Vista aérea de uma villa com terraço entre palmeiras, na floresta tropical",
+        "galleryAlts": [
+          "Casas de bambu com um passadiço de madeira à beira-mar",
+          "Vista próxima de um forro de varas de cana, com padrões de sol e sombra",
+          "Telhado de telhas entre palmeiras e folhagem tropical"
+        ]
+      },
+      "horizon-tower": {
+        "location": "Centro urbano denso",
+        "summary": "Uma torre que se curva ao encontro do horizonte urbano, de modo que nenhum andar tem a mesma planta.",
+        "concept": [
+          "As lajes giram 1,2 grau de um pavimento para o outro. Ao longo de 60 andares, a curva se soma numa torção suave, que quebra o vento e dá a cada apartamento uma vista diferente.",
+          "A fachada é uma pele dupla de vidro curvo. A camada externa protege do sol e ventila, a interna isola, e o espaço entre elas vira um jardim estreito a cada dez andares."
+        ],
+        "materials": [
+          {
+            "name": "Vidro laminado curvo",
+            "detail": "Pele externa, curvada a frio no canteiro."
+          },
+          {
+            "name": "Montantes de alumínio",
+            "detail": "Esbeltos, anodizados em bronze claro."
+          },
+          {
+            "name": "Núcleo de concreto armado",
+            "detail": "Fôrma autotrepante, um andar a cada quatro dias."
+          },
+          {
+            "name": "Jardins suspensos plantados",
+            "detail": "A cada décimo andar, no vão da fachada."
+          }
+        ],
+        "coverAlt": "Edifício alto moderno de vidro curvo erguendo-se contra o céu",
+        "galleryAlts": [
+          "Dois arranha-céus de vidro refletivo, com reflexos distorcidos dos edifícios vizinhos",
+          "Vista de baixo para cima de um edifício curvo de vidro azul e turquesa",
+          "Arranha-céu moderno com fachada curva de vidro, à noite"
+        ]
+      }
+    },
+    "viewProject": "Ver projeto"
+  },
+  "project": {
+    "concept": "Conceito",
+    "materials": "Materiais",
+    "gallery": "Galeria",
+    "aboutLabel": "Sobre o projeto",
+    "galleryCount_one": "{{count}} fotografia — selecione para ampliar",
+    "galleryCount_other": "{{count}} fotografias — selecione para ampliar",
+    "enlarge": "Ampliar fotografia {{current}} de {{total}}: {{alt}}",
+    "previousProject": "Projeto anterior",
+    "nextProject": "Próximo projeto",
+    "moreProjects": "Mais projetos"
+  },
+  "lightbox": {
+    "label": "{{title}}, fotografia {{current}} de {{total}}",
+    "close": "Fechar",
+    "previous": "Anterior",
+    "next": "Próxima"
+  },
+  "about": {
+    "eyebrow": "03 — Sobre",
+    "titleLines": [
+      "Projetando espaços.",
+      "Criando experiências."
+    ],
+    "facts": {
+      "founded": "Fundação",
+      "practice": "Atuação",
+      "practiceValue": "Arquitetura, interiores, visualização 3D",
+      "projects": "Projetos exibidos"
+    },
+    "images": {
+      "intro": "Casa moderna com grandes janelas e laje plana, sobre um gramado verde",
+      "studio": "Edifício moderno com fachada geométrica",
+      "philosophy": "Casa moderna com grandes janelas voltadas para uma floresta",
+      "band": "Pilares altos de concreto que se afastam em um corredor escuro"
+    },
+    "studio": {
+      "eyebrow": "O estúdio",
+      "heading": "Um estúdio que constrói o modelo antes do edifício.",
+      "paragraphs": [
+        "O Architecture 3D foi fundado em 2012, por um pequeno grupo de arquitetos que queria desenhar em três dimensões desde o primeiro croqui. Hoje o estúdio projeta casas, torres e edifícios públicos.",
+        "Todo projeto é modelado antes de ser detalhado para a obra. O modelo não é uma ferramenta de apresentação: é onde se testam a estrutura, a luz e a sequência dos ambientes, e onde os clientes percorrem o edifício meses antes de o canteiro abrir."
+      ]
+    },
+    "philosophy": {
+      "eyebrow": "Filosofia",
+      "statement": "Arquitetura é a ordem em que uma pessoa encontra a luz, o material e o espaço.",
+      "paragraphs": [
+        "Partimos do terreno: sua inclinação, sua orientação, o modo como o sol o atravessa em janeiro e em julho. A planta vem depois. Um edifício deve parecer que não poderia estar em nenhum outro lugar.",
+        "Escolhemos poucos materiais e os usamos pelo que são. O concreto fica como foi moldado, a madeira envelhece à vista e o vidro é usado onde há algo que valha a pena ver."
+      ]
+    },
+    "values": {
+      "eyebrow": "Valores",
+      "heading": "Cinco princípios de trabalho.",
+      "items": [
+        {
+          "title": "O terreno primeiro",
+          "text": "Todo projeto começa pela orientação, pelo clima e pelo solo, antes de qualquer forma ser desenhada."
+        },
+        {
+          "title": "Materiais honestos",
+          "text": "Poucos materiais, usados pelo que são. Nada é acabado para parecer outra coisa."
+        },
+        {
+          "title": "A luz como estrutura",
+          "text": "As aberturas são posicionadas para trazer luz natural onde ela é necessária e sombra onde não é."
+        },
+        {
+          "title": "Feito para ser reparado",
+          "text": "Os detalhes são desenhados para que peças possam ser trocadas e as superfícies envelheçam sem perder qualidade."
+        },
+        {
+          "title": "Desenhado em três dimensões",
+          "text": "Um modelo é feito em cada etapa, para que cada decisão possa ser percorrida antes de ser construída."
+        }
+      ]
+    },
+    "approach": {
+      "eyebrow": "Abordagem criativa",
+      "quote": "Modelamos cada decisão antes de construí-la.",
+      "intro": "O estúdio trabalha em quatro etapas. Cada uma é testada no modelo antes de a seguinte começar.",
+      "steps": [
+        {
+          "title": "Levantamento",
+          "text": "Topografia, orientação e clima são registrados no local e reconstruídos no modelo."
+        },
+        {
+          "title": "Modelo",
+          "text": "Volumetria e luz natural são estudadas em três dimensões, e os clientes percorrem cada versão."
+        },
+        {
+          "title": "Detalhamento",
+          "text": "Materiais, juntas e estrutura são resolvidos em escala real dentro do modelo."
+        },
+        {
+          "title": "Obra",
+          "text": "O mesmo modelo vai para o canteiro, onde serve para coordenar as equipes e conferir cada concretagem."
+        }
+      ]
+    }
+  },
+  "footer": {
+    "contact": "Contato",
+    "cta": "Tem um terreno em mente?",
+    "ctaAction": "Escreva para o estúdio",
+    "navigate": "Navegar",
+    "projects": "Projetos",
+    "about": "Estúdio de arquitetura que projeta casas, torres e edifícios públicos.",
+    "email": "E-mail",
+    "phone": "Telefone",
+    "rights": "© {{year}} Architecture 3D. Todos os direitos reservados.",
+    "credits": "Fotografias do Unsplash. Os projetos exibidos são fictícios."
+  },
+  "notFound": {
+    "page": {
+      "documentTitle": "Página não encontrada",
+      "eyebrow": "404",
+      "line1": "Esta página",
+      "line2": "não existe.",
+      "back": "Voltar ao início"
+    },
+    "project": {
+      "documentTitle": "Projeto não encontrado",
+      "eyebrow": "404 — Projeto",
+      "line1": "Projeto",
+      "line2": "não encontrado.",
+      "note": "O endereço pode ter mudado, ou o projeto não está mais listado.",
+      "back": "Todos os projetos"
+    }
+  }
+}

@@ -1,0 +1,205 @@
+@import "tailwindcss";
+
+/* ───────────────────────── Design tokens ───────────────────────── */
+@theme {
+  /* Remove a paleta padrão do Tailwind: só existem as cores do projeto */
+  --color-*: initial;
+
+  /* Fundos: preto e grafite */
+  --color-ink-950: #060606;
+  --color-ink-900: #0b0b0c;
+  --color-graphite-800: #141415;
+  --color-graphite-700: #1c1c1e;
+  --color-graphite-600: #2a2a2d;
+
+  /* Textos: branco quente e cinzas */
+  --color-bone-50: #f4f2ee;
+  --color-bone-100: #e8e5df;
+  --color-ash-300: #bdbbb5;
+  --color-ash-400: #9b9a96;
+  --color-ash-500: #75746f;
+
+  /* Acento discreto (usar com parcimônia) */
+  --color-brass-400: #b89d72;
+
+  /* Linhas e divisores */
+  --color-line: rgb(255 255 255 / 0.1);
+
+  /* Tipografia */
+  /* Títulos: Cormorant Garamond (serifa de alto contraste, tom editorial).
+     Textos: Manrope (sans geométrica e legível). Números, categorias e
+     legendas: Manrope em caixa-alta espaçada (classe font-detail). */
+  --font-display: "Cormorant Garamond", "Cormorant", ui-serif, Georgia, serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-detail: "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+  /* Escala tipográfica fluida */
+  /* Cormorant tem altura-x pequena: os tamanhos são maiores que os de uma serifa
+     comum, com entrelinha justa nos títulos grandes e peso 400 (500 nos pequenos). */
+  --text-display: clamp(3.5rem, 10.5vw, 10.5rem);
+  --text-display--line-height: 0.9;
+  --text-display--font-weight: 400;
+  --text-headline: clamp(2.5rem, 5.4vw, 5rem);
+  --text-headline--line-height: 0.98;
+  --text-headline--font-weight: 400;
+  --text-title: clamp(1.625rem, 2.5vw, 2.5rem);
+  --text-title--line-height: 1.08;
+  --text-title--font-weight: 500;
+  --text-page-title: clamp(3rem, 8vw, 8rem);
+  --text-page-title--line-height: 0.95;
+  --text-page-title--font-weight: 400;
+  --text-section: clamp(2.25rem, 4.6vw, 4.25rem);
+  --text-section--line-height: 1.02;
+  --text-section--font-weight: 400;
+  --text-statement: clamp(1.875rem, 3.6vw, 3.5rem);
+  --text-statement--line-height: 1.1;
+  --text-statement--font-weight: 400;
+  --text-lead: 1.0625rem;
+  --text-lead--line-height: 1.7;
+  --text-eyebrow: 0.6875rem;
+  --text-eyebrow--line-height: 1;
+
+  --tracking-tightest: -0.015em;
+  --tracking-eyebrow: 0.24em;
+
+  /* Largura máxima do conteúdo (max-w-stage) */
+  --container-stage: 105rem;
+
+  /* Easing cinematográfico (ease-cinematic) */
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ───────────────────────── Base ───────────────────────── */
+@layer base {
+  :root {
+    --gutter: clamp(1.25rem, 4vw, 4rem);
+    color-scheme: dark;
+  }
+
+  html {
+    background: var(--color-ink-950);
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-ink-950 font-sans font-normal text-bone-100 antialiased;
+    min-height: 100svh;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  img,
+  video {
+    display: block;
+    max-width: 100%;
+  }
+
+  ::selection {
+    background: var(--color-bone-50);
+    color: var(--color-ink-950);
+  }
+
+  :focus-visible {
+    outline: 1px solid var(--color-brass-400);
+    outline-offset: 4px;
+  }
+
+  /* Scrollbar discreta */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-graphite-600) transparent;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* ───────────────────────── Japonês ─────────────────────────
+   Cormorant Garamond e Manrope não têm kana nem kanji. No japonês entram
+   Noto Serif/Sans JP, com entrelinha maior, sem tracking negativo e sem itálico
+   (o japonês não tem itálico: o destaque vira só a cor cinza). */
+html:lang(ja) {
+  --font-detail: "Noto Sans JP", "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Noto Serif JP", "Cormorant Garamond", ui-serif, serif;
+  --font-sans: "Noto Sans JP", "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --tracking-tightest: 0;
+  --tracking-eyebrow: 0.12em;
+  --text-display--line-height: 1.12;
+  --text-headline--line-height: 1.22;
+  --text-title--line-height: 1.35;
+  --text-page-title--line-height: 1.18;
+  --text-section--line-height: 1.25;
+  --text-statement--line-height: 1.4;
+  --text-lead--line-height: 1.9;
+  line-break: strict;
+}
+
+:lang(ja) em {
+  font-style: normal;
+}
+
+/* ───────────────────────── Utilitários do projeto ───────────────────────── */
+@utility eyebrow {
+  font-family: var(--font-detail);
+  font-size: var(--text-eyebrow);
+  line-height: var(--text-eyebrow--line-height);
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-ash-400);
+}
+
+/* Link de texto: sublinhado fino que se desenha da esquerda no hover/foco */
+@utility link-line {
+  position: relative;
+  display: inline-block;
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: -0.2em;
+    height: 1px;
+  }
+
+  &::before {
+    background: color-mix(in srgb, currentColor 30%, transparent);
+  }
+
+  &::after {
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.7s var(--ease-cinematic);
+  }
+
+  &:hover::after,
+  &:focus-visible::after {
+    transform: scaleX(1);
+  }
+}
+
+/* Feedback de toque/clique: o elemento "afunda" levemente enquanto pressionado.
+   Em telas de toque, onde não existe hover, é o principal sinal de resposta. */
+@utility press {
+  transition:
+    transform 0.35s var(--ease-cinematic),
+    opacity 0.35s var(--ease-cinematic);
+  -webkit-tap-highlight-color: transparent;
+
+  &:active {
+    transform: scale(0.97);
+    opacity: 0.8;
+  }
+}

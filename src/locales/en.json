@@ -1,0 +1,651 @@
+{
+  "meta": {
+    "description": "Architecture 3D is an architecture studio. Houses, towers and public buildings, designed in three dimensions."
+  },
+  "brand": {
+    "homeLabel": "Architecture 3D — home"
+  },
+  "nav": {
+    "projects": "Projects",
+    "experience": "Experience",
+    "about": "About",
+    "primary": "Primary navigation",
+    "mobile": "Mobile navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "language": {
+    "label": "Language",
+    "choose": "Choose language"
+  },
+  "common": {
+    "location": "Setting",
+    "year": "Year",
+    "category": "Category",
+    "photograph": "Photograph",
+    "builtArea": "Built area",
+    "allProjects": "All projects",
+    "backToTop": "Back to top",
+    "scroll": "Scroll",
+    "photoCredit": "Photo — {{author}} / {{source}}",
+    "figure": "Fig. {{n}}"
+  },
+  "studio": {
+    "tagline": "Architecture · Interiors · 3D"
+  },
+  "categories": {
+    "all": "All",
+    "residential": "Residential",
+    "minimalist": "Minimalist",
+    "contemporary": "Contemporary",
+    "commercial": "Commercial",
+    "experimental": "Experimental",
+    "brutalist": "Brutalist",
+    "sustainable": "Sustainable",
+    "futuristic": "Futuristic"
+  },
+  "hero": {
+    "eyebrow": "International architecture studio",
+    "titleLines": [
+      "Architecture",
+      "Beyond",
+      "Boundaries."
+    ],
+    "description": "An architecture studio. Houses, towers and public buildings, designed in three dimensions and built in concrete, timber and glass.",
+    "cta": "Explore Projects",
+    "scrollLabel": "Scroll to projects",
+    "imageAlt": "Tall concrete pillars receding into a dark hallway",
+    "insetAlt": "Modern concrete facade with a rhythm of repeating windows"
+  },
+  "projects": {
+    "eyebrow": "01 — Projects",
+    "title": "Selected work,",
+    "intro": "Houses, towers, museums and pavilions. Every project is modelled in three dimensions before it is drawn for construction.",
+    "filterLabel": "Filter projects by category",
+    "showing": "Showing {{visible}} / {{total}}",
+    "countLabel_one": "{{count}} project",
+    "countLabel_other": "{{count}} projects",
+    "items": {
+      "casa-horizon": {
+        "location": "Coastal hillside",
+        "summary": "A single-storey house set back from the crest of the hill, so the sea appears only once you are inside.",
+        "concept": [
+          "The plan is one room deep. Every space takes light from two sides and looks through the house to the water, with no corridor between the entrance and the view.",
+          "Roof and walls are clad in the same grey skin and kept low, so from the road the building reads as part of the ridge rather than something placed on it."
+        ],
+        "materials": [
+          {
+            "name": "Weathered pine",
+            "detail": "Untreated cladding, left to silver in the salt air."
+          },
+          {
+            "name": "Standing-seam zinc",
+            "detail": "One continuous roof surface that folds down into the walls."
+          },
+          {
+            "name": "Lime plaster",
+            "detail": "Interior walls, applied by hand in three coats."
+          },
+          {
+            "name": "Local stone",
+            "detail": "Terraces and the garden wall, quarried nearby."
+          }
+        ],
+        "coverAlt": "Grey summer house on a grassy hill above the sea",
+        "galleryAlts": [
+          "Small house on a grassy hill",
+          "House standing near the sea",
+          "Dark room with light entering through a window"
+        ]
+      },
+      "the-concrete-house": {
+        "location": "Dense urban plot",
+        "summary": "One material, one structural grid and a single door to the street.",
+        "concept": [
+          "The house is cast in place and left as it came out of the formwork. There is no cladding to hide a joint, so every opening is drawn once and built as drawn.",
+          "Rooms are separated by thickness rather than by walls: deep reveals, a staircase cut from the same pour, and a roof terrace that holds the only planting."
+        ],
+        "materials": [
+          {
+            "name": "Board-formed concrete",
+            "detail": "Cast in place with pine formwork; the grain stays on the surface."
+          },
+          {
+            "name": "Polished screed",
+            "detail": "A continuous floor from the living room to the terrace."
+          },
+          {
+            "name": "Black steel",
+            "detail": "Window frames and balustrades, 8 mm plate."
+          },
+          {
+            "name": "Oiled cumaru",
+            "detail": "Doors and shutters, the only warm material."
+          }
+        ],
+        "coverAlt": "Contemporary house in white and brown concrete",
+        "galleryAlts": [
+          "Concrete stairs spiralling down inside a structure",
+          "White concrete wall in daylight",
+          "Modern living room with large windows and a view"
+        ]
+      },
+      "skyline-residence": {
+        "location": "Central urban block",
+        "summary": "A residential tower cut into stacked volumes, each stepping back to leave a planted terrace.",
+        "concept": [
+          "From the street the setbacks read as a profile against the sky. From inside they become gardens: every third floor has a shared terrace with mature trees planted in deep soil.",
+          "The structure is a concrete core with a light perimeter frame, which keeps the facade free to be almost entirely glass."
+        ],
+        "materials": [
+          {
+            "name": "Low-iron glass",
+            "detail": "Floor-to-ceiling curtain wall, triple-glazed."
+          },
+          {
+            "name": "Anodised aluminium",
+            "detail": "Vertical fins that shade the south and west faces."
+          },
+          {
+            "name": "Cast-in-place concrete",
+            "detail": "Core and slabs, left exposed in the lobbies."
+          },
+          {
+            "name": "Planted terraces",
+            "detail": "Native species in soil beds 1.2 m deep."
+          }
+        ],
+        "coverAlt": "Glass skyscrapers rising above green trees",
+        "galleryAlts": [
+          "Glass skyscraper with a stepped facade",
+          "Tall modern skyscraper against a clear blue sky",
+          "Glass curtain-wall buildings"
+        ]
+      },
+      "urban-museum": {
+        "location": "Urban street corner",
+        "summary": "A museum whose faceted skin turns the street corner into a public room.",
+        "concept": [
+          "The ground floor is open on three sides and has no ticket line: the foyer is part of the street, and the galleries begin where the stair begins.",
+          "Above it, a skin of repeating panels filters north light into the exhibition floors, so the galleries are lit evenly and never by direct sun."
+        ],
+        "materials": [
+          {
+            "name": "Precast concrete panels",
+            "detail": "Hexagonal modules cast from three moulds."
+          },
+          {
+            "name": "Brushed stainless steel",
+            "detail": "Handrails and the underside of the entrance canopy."
+          },
+          {
+            "name": "Oak flooring",
+            "detail": "Gallery floors, laid in long boards."
+          },
+          {
+            "name": "Fritted glass roof",
+            "detail": "Over the main stair, printed to cut direct sun."
+          }
+        ],
+        "coverAlt": "Building with a hexagonal facade against the sky",
+        "galleryAlts": [
+          "Building with a patterned facade against the sky",
+          "Concrete building with a glass roof and stairs",
+          "Building with a curved, textured facade and stairs"
+        ]
+      },
+      "villa-serenity": {
+        "location": "Lakeside",
+        "summary": "A villa organised around a single pool, with deep shade on every side of it.",
+        "concept": [
+          "The living spaces open directly onto the water. Roofs project two metres beyond the glass, so the terraces stay cool through the afternoon and the interior never faces direct sun.",
+          "Everything is white or stone-grey. Colour comes from what the site provides: the lake, the garden, the light at the end of the day."
+        ],
+        "materials": [
+          {
+            "name": "White lime render",
+            "detail": "Walls, renewed rather than repainted."
+          },
+          {
+            "name": "Carrara marble",
+            "detail": "Terrace paving and pool coping."
+          },
+          {
+            "name": "Teak slats",
+            "detail": "Ceilings under the roof overhangs."
+          },
+          {
+            "name": "Handmade pool tile",
+            "detail": "Matte grey-green, fired in small batches."
+          }
+        ],
+        "coverAlt": "White and grey concrete villa beside a swimming pool",
+        "galleryAlts": [
+          "White concrete villa with a swimming pool",
+          "Modern white villa with a pool and outdoor lounge",
+          "White villa beside a swimming pool, in grey tones"
+        ]
+      },
+      "the-white-pavilion": {
+        "location": "Island garden",
+        "summary": "A single white volume built to study how light moves across a surface during one day.",
+        "concept": [
+          "The pavilion has no programme beyond being walked through. A curved roof rests on slender columns, and a narrow corridor leads from the shadow of the entrance to a bright opening at the far end.",
+          "At 120 square metres it is the studio’s smallest building and the closest to a model: every decision is visible."
+        ],
+        "materials": [
+          {
+            "name": "White lime-cement render",
+            "detail": "Walls and roof, trowelled in a single day."
+          },
+          {
+            "name": "Raw steel",
+            "detail": "Round columns, 120 mm in section."
+          },
+          {
+            "name": "Larch battens",
+            "detail": "Lining the entrance corridor."
+          },
+          {
+            "name": "Frosted glass",
+            "detail": "The end wall, which glows without showing the garden."
+          }
+        ],
+        "coverAlt": "Minimalist white building with a distinctive architectural form",
+        "galleryAlts": [
+          "Curved roof on slender white columns",
+          "Narrow corridor with vertical wooden walls leading to a bright white doorway",
+          "Black and white view of a concrete corner with sharp triangular shadows"
+        ]
+      },
+      "casa-aurea": {
+        "location": "West-facing slope",
+        "summary": "A house built around the hour before sunset, when the stone facade turns the colour of honey.",
+        "concept": [
+          "The living rooms face west and sit under a deep stone overhang, so the low evening sun reaches the floor but never the glass.",
+          "Inside, slatted timber walls absorb sound and soften the light. The house is quiet in a way that has less to do with insulation than with the rhythm of its surfaces."
+        ],
+        "materials": [
+          {
+            "name": "Honed limestone",
+            "detail": "Facade and terraces, quarried 40 km from the site."
+          },
+          {
+            "name": "Slatted oak",
+            "detail": "Wall linings in the living areas, left unvarnished."
+          },
+          {
+            "name": "Lime plaster",
+            "detail": "Bedrooms and corridors, tinted with natural ochre."
+          },
+          {
+            "name": "Bronze",
+            "detail": "Window frames and door handles, which darken with use."
+          }
+        ],
+        "coverAlt": "Modern house with stone details glowing in the light of sunset",
+        "galleryAlts": [
+          "White villa with a patio and a pool, among trees in evening light",
+          "Calm interior with slatted wooden walls and warm, soft light over the lounge",
+          "Room with exposed wooden beams, a sofa and a lit lamp"
+        ]
+      },
+      "the-black-pavilion": {
+        "location": "Wooded clearing",
+        "summary": "A single mass of dark concrete, ribbed on the outside so that the light has something to cut into.",
+        "concept": [
+          "The pavilion is a gallery with almost no windows. Its walls are cast with vertical ribs 90 mm deep, and the shadow they throw changes the building's tone from morning to evening.",
+          "Stairs, ramps and a covered terrace are cut out of the volume rather than added to it, so the building reads as one block that has been excavated."
+        ],
+        "materials": [
+          {
+            "name": "Pigmented concrete",
+            "detail": "Cast in place with black oxide in the mix, ribbed by liners in the formwork."
+          },
+          {
+            "name": "Sandblasted steps",
+            "detail": "Treads and landings, roughened for grip in winter."
+          },
+          {
+            "name": "Blackened steel",
+            "detail": "Handrails and door leaves, waxed rather than painted."
+          },
+          {
+            "name": "Basalt aggregate",
+            "detail": "Exposed in the floors of the lower gallery."
+          }
+        ],
+        "coverAlt": "Monochrome view of a brutalist concrete building with a ribbed facade and trees in front",
+        "galleryAlts": [
+          "Brutalist concrete structure of stacked volumes and angular forms",
+          "Raw concrete architecture with stairs and open spaces",
+          "Black-and-white concrete facade with a dense grid of deeply recessed windows"
+        ]
+      },
+      "solstice-house": {
+        "location": "Open meadow",
+        "summary": "A timber house that follows the sun's path through the year and needs almost nothing else to stay warm.",
+        "concept": [
+          "The glazing is sized for the winter sun, which reaches the back wall of the living room in June, and shaded by the roof overhang in December. Heating is a small wood stove that is rarely lit.",
+          "The structure is laminated timber from a certified local forest. The house touches the ground lightly, on concrete piers, so the meadow beneath stays intact."
+        ],
+        "materials": [
+          {
+            "name": "Cross-laminated timber",
+            "detail": "Walls and roof, left visible inside."
+          },
+          {
+            "name": "Photovoltaic roof panels",
+            "detail": "Cover the house's annual electricity use."
+          },
+          {
+            "name": "Wood-fibre insulation",
+            "detail": "300 mm in the walls, vapour-open."
+          },
+          {
+            "name": "Rainwater cistern",
+            "detail": "Buried under the deck; supplies the garden and toilets."
+          }
+        ],
+        "coverAlt": "Modern timber house with large windows and a deck, in a rural landscape",
+        "galleryAlts": [
+          "White stone-walled house with solar panels and a terrace on a green hillside",
+          "Modern A-frame living room with a sofa, rug and staircase, looking out to the forest",
+          "Close view of a green triangular roof of a timber house against a blue sky"
+        ]
+      },
+      "atelier-no-08": {
+        "location": "Former printing works",
+        "summary": "A studio for twelve designers, in a brick shell with a glass edge.",
+        "concept": [
+          "The building was a small printing works. We kept its brick walls and replaced everything behind them: a steel frame, new floors and a facade of tall, narrow openings.",
+          "The plan is deliberately open. Desks sit along the glazed edge; the services and a single meeting room are gathered in the dark centre of the plan."
+        ],
+        "materials": [
+          {
+            "name": "Reclaimed brick",
+            "detail": "Original walls, cleaned and repointed."
+          },
+          {
+            "name": "Weathering steel",
+            "detail": "New frame and window surrounds."
+          },
+          {
+            "name": "Clear float glass",
+            "detail": "Full-height openings, fixed and openable."
+          },
+          {
+            "name": "Terrazzo",
+            "detail": "Floors, cast from the demolition debris."
+          }
+        ],
+        "coverAlt": "Modern office building with a glass and brick facade at sunset",
+        "galleryAlts": [
+          "Brick building facade with glass windows, a railing and a street-level shopfront",
+          "Bright open-plan office with desks and chairs beside large windows",
+          "Brick facade with a rhythm of tall, narrow dark openings"
+        ]
+      },
+      "ocean-frame": {
+        "location": "Dune coast",
+        "summary": "Two houses on stilts, each framing a different view of the same shore.",
+        "concept": [
+          "The houses stand on timber piles above the dune, as the local code requires, and the space beneath is left open for sand and wind to pass through. From the beach they read as two light frames, one slightly behind the other.",
+          "Every room has one large opening facing the sea and a small one facing the land. Outside stairs and balconies make the sea a part of the daily route through the house."
+        ],
+        "materials": [
+          {
+            "name": "Treated pine piles",
+            "detail": "The foundation, driven 6 m into the sand."
+          },
+          {
+            "name": "Cedar cladding",
+            "detail": "Left to weather to silver in a season."
+          },
+          {
+            "name": "Marine-grade aluminium",
+            "detail": "Window frames and balustrades."
+          },
+          {
+            "name": "Whitewashed boards",
+            "detail": "Interior floors and ceilings."
+          }
+        ],
+        "coverAlt": "Two modern beach houses with outdoor stairs leading up to their balconies",
+        "galleryAlts": [
+          "Bright living room of a beach house with high ceilings, large windows and a balcony",
+          "A chair and a lamp on a balcony overlooking the ocean",
+          "Aerial view of houses at the edge of a rocky shoreline"
+        ]
+      },
+      "the-vertical-museum": {
+        "location": "Narrow city lot",
+        "summary": "A museum stacked on a plot of 12 by 30 metres, where the visit is a single ascent.",
+        "concept": [
+          "The site is a narrow lot between two streets, so the museum grows upward. Galleries are stacked and linked by one continuous stair, which becomes the main exhibit.",
+          "A dark, finely lined facade keeps the street's noise outside. Light enters instead through the stair, from the top of the building."
+        ],
+        "materials": [
+          {
+            "name": "Dark anodised aluminium",
+            "detail": "Vertical fins, 30 mm deep, over the whole facade."
+          },
+          {
+            "name": "Pale polished concrete",
+            "detail": "Stair, ramps and gallery floors."
+          },
+          {
+            "name": "Laminated glass",
+            "detail": "Stair balustrades and the rooflight."
+          },
+          {
+            "name": "White plaster",
+            "detail": "Gallery walls, flat and without skirting."
+          }
+        ],
+        "coverAlt": "Modern museum building with a dark facade and white accents",
+        "galleryAlts": [
+          "Visitors on the grand staircase of an art gallery",
+          "Interior ramp in pale concrete and glass of a contemporary art museum",
+          "Detail of a modern facade with repeating vertical lines"
+        ]
+      },
+      "casa-nativa": {
+        "location": "Tropical forest",
+        "summary": "A house built from what grows within a kilometre of it, and designed to be open to the weather.",
+        "concept": [
+          "Bamboo, palm thatch and local clay tile make up almost the whole building. None of it travelled far, and all of it can be repaired by the people who live there.",
+          "The rooms are pavilions around a shaded walkway, with no glass. Air moves through the open sides, and deep roofs keep the rain out."
+        ],
+        "materials": [
+          {
+            "name": "Treated bamboo",
+            "detail": "Frame and ceilings, boron-treated against insects."
+          },
+          {
+            "name": "Clay roof tiles",
+            "detail": "Fired in the village, 2 km away."
+          },
+          {
+            "name": "Palm thatch",
+            "detail": "Roofs of the open pavilions."
+          },
+          {
+            "name": "Compacted earth",
+            "detail": "Floors and low walls, sealed with natural oil."
+          }
+        ],
+        "coverAlt": "Aerial view of a villa with a terrace among palm trees in the rainforest",
+        "galleryAlts": [
+          "Bamboo houses with a wooden walkway beside the sea",
+          "Close view of a ceiling made of cane, with patterns of sun and shadow",
+          "Tiled roof among palm trees and tropical foliage"
+        ]
+      },
+      "horizon-tower": {
+        "location": "Dense city centre",
+        "summary": "A tower that bends to meet the skyline, so that no two floors have the same plan.",
+        "concept": [
+          "The floor plates rotate by 1.2 degrees from one level to the next. Over 60 floors the curve adds up to a gentle twist, which breaks the wind and gives each apartment a different view.",
+          "The facade is a double skin of curved glass. The outer layer shades and ventilates, the inner one insulates, and the space between them is a narrow garden every ten floors."
+        ],
+        "materials": [
+          {
+            "name": "Curved laminated glass",
+            "detail": "Outer skin, cold-bent on site."
+          },
+          {
+            "name": "Aluminium mullions",
+            "detail": "Slim, anodised in a pale bronze."
+          },
+          {
+            "name": "Reinforced concrete core",
+            "detail": "Self-climbing formwork, one floor every four days."
+          },
+          {
+            "name": "Planted sky gardens",
+            "detail": "Every tenth floor, in the cavity of the facade."
+          }
+        ],
+        "coverAlt": "Curved modern glass high-rise rising against the sky",
+        "galleryAlts": [
+          "Two reflective glass skyscrapers with distorted reflections of nearby buildings",
+          "Low-angle view looking up at a curved blue and teal glass building",
+          "Modern skyscraper with a curved glass facade at night"
+        ]
+      }
+    },
+    "viewProject": "View project"
+  },
+  "project": {
+    "concept": "Concept",
+    "materials": "Materials",
+    "gallery": "Gallery",
+    "aboutLabel": "About the project",
+    "galleryCount_one": "{{count}} photograph — select to enlarge",
+    "galleryCount_other": "{{count}} photographs — select to enlarge",
+    "enlarge": "Enlarge photograph {{current}} of {{total}}: {{alt}}",
+    "previousProject": "Previous project",
+    "nextProject": "Next project",
+    "moreProjects": "More projects"
+  },
+  "lightbox": {
+    "label": "{{title}}, photograph {{current}} of {{total}}",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "about": {
+    "eyebrow": "03 — About",
+    "titleLines": [
+      "Designing spaces.",
+      "Creating experiences."
+    ],
+    "facts": {
+      "founded": "Founded",
+      "practice": "Practice",
+      "practiceValue": "Architecture, interiors, 3D visualisation",
+      "projects": "Projects shown"
+    },
+    "images": {
+      "intro": "Modern house with large windows and a flat roof, set on a green lawn",
+      "studio": "Modern building with a geometric facade",
+      "philosophy": "Modern house with large windows overlooking a forest",
+      "band": "Tall concrete pillars receding into a dark hallway"
+    },
+    "studio": {
+      "eyebrow": "The studio",
+      "heading": "A studio that builds the model before the building.",
+      "paragraphs": [
+        "Architecture 3D was founded in 2012 by a small group of architects who wanted to draw in three dimensions from the first sketch. Today the studio designs houses, towers and public buildings.",
+        "Every project is modelled before it is drawn for construction. The model is not a presentation tool: it is where structure, light and the sequence of rooms are tested, and where clients walk through the building months before the site opens."
+      ]
+    },
+    "philosophy": {
+      "eyebrow": "Philosophy",
+      "statement": "Architecture is the order in which a person meets light, material and space.",
+      "paragraphs": [
+        "We start from the site: its slope, its orientation, the way the sun crosses it in January and in July. The plan follows. A building should look as if it could not stand anywhere else.",
+        "We choose few materials and use them as what they are. Concrete is left as it was cast, timber is left to weather, and glass is used where there is something worth seeing."
+      ]
+    },
+    "values": {
+      "eyebrow": "Values",
+      "heading": "Five principles we work by.",
+      "items": [
+        {
+          "title": "Site first",
+          "text": "Every design begins with orientation, climate and ground, before any form is drawn."
+        },
+        {
+          "title": "Honest materials",
+          "text": "Few materials, used as what they are. Nothing is finished to look like something else."
+        },
+        {
+          "title": "Light as structure",
+          "text": "Openings are placed to bring daylight where it is needed and shade where it is not."
+        },
+        {
+          "title": "Built to be repaired",
+          "text": "Details are drawn so that parts can be replaced and surfaces can age without losing quality."
+        },
+        {
+          "title": "Drawn in three dimensions",
+          "text": "A model is made at every stage, so each decision can be walked through before it is built."
+        }
+      ]
+    },
+    "approach": {
+      "eyebrow": "Creative approach",
+      "quote": "We model every decision before we build it.",
+      "intro": "The studio works in four stages. Each one is tested in the model before the next begins.",
+      "steps": [
+        {
+          "title": "Survey",
+          "text": "Topography, orientation and climate are recorded on site and rebuilt in the model."
+        },
+        {
+          "title": "Model",
+          "text": "Massing and daylight are studied in three dimensions, and clients walk through each version."
+        },
+        {
+          "title": "Detail",
+          "text": "Materials, joints and structure are resolved at full scale in the model."
+        },
+        {
+          "title": "Build",
+          "text": "The same model goes to site, where it is used to coordinate trades and check each pour."
+        }
+      ]
+    }
+  },
+  "footer": {
+    "contact": "Contact",
+    "cta": "Have a site in mind?",
+    "ctaAction": "Write to the studio",
+    "navigate": "Navigate",
+    "projects": "Projects",
+    "about": "An architecture studio working on houses, towers and public buildings.",
+    "email": "Email",
+    "phone": "Phone",
+    "rights": "© {{year}} Architecture 3D. All rights reserved.",
+    "credits": "Photographs from Unsplash. The projects shown are fictional."
+  },
+  "notFound": {
+    "page": {
+      "documentTitle": "Page not found",
+      "eyebrow": "404",
+      "line1": "This page",
+      "line2": "does not exist.",
+      "back": "Back to home"
+    },
+    "project": {
+      "documentTitle": "Project not found",
+      "eyebrow": "404 — Project",
+      "line1": "Project",
+      "line2": "not found.",
+      "note": "The address may have changed, or the project is no longer listed.",
+      "back": "All projects"
+    }
+  }
+}
