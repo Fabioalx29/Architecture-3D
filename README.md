@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Architecture 3D
 
 Site de apresentação de projetos arquitetônicos. Estética premium, moderna e cinematográfica.
@@ -61,3 +62,6 @@ O alias `@/` aponta para `src/`.
   `ScrollManager` e `lib/scroll.ts` cuidam de âncoras, topo e voltar/avançar (a posição é restaurada).
 - `MotionConfig reducedMotion="user"` e `useReducedMotion` respeitam a preferência do sistema;
   as revelações por recorte (clip-path) e o parallax também são desligados nesse caso.
+=======
+# Architecture-3D
+>>>>>>> 5430b31081abaf9edcedf3d0f93f6ada6afdb8c1
